@@ -1,0 +1,43 @@
+body {
+    background-color: #0b0b0d; /* negro oscuro */
+    color: #e0d4ff; /* texto morado claro */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #b57bff; /* morado neón */
+    text-shadow: 0 0 10px #b57bff;
+}
+
+/* Mensaje del controlador */
+.mensaje {
+    color: #ff4df0; /* rosa neón */
+    text-shadow: 0 0 8px #ff4df0;
+    font-size: 1.2em;
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* Enlaces estilo botón neón */
+a {
+    color: #c78cff;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 15px;
+    background: rgba(111, 0, 255, 0.2);
+    border: 1px solid #7f39ff;
+    border-radius: 6px;
+    box-shadow: 0 0 10px #7f39ff;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #9d4dff;
+    box-shadow: 0 0 15px #d08fff;
+    color: #fff;
+}
